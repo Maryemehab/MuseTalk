@@ -59,3 +59,11 @@ ls
 git init
 git config --global user.name maryemehab
 git config --global user.email mariiamehab714@gmail.com
+git add .
+git commit -m "Initial commit from Lightning AI"
+git branch -M main
+git remote add origin https://github.com/Maryemehab/MuseTalk
+git remote -v
+git push -u origin main
+nano .gitignore
+git push -u origin main
